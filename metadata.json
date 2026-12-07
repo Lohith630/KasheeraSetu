@@ -1,0 +1,6 @@
+{
+  "name": "KsheeraSetu",
+  "description": "Karnataka dairy farmer milk collection records, FAT/SNF quality pricing, monthly analytics, livestock health guidance, and nearby veterinary discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
